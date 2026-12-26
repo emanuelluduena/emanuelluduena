@@ -27,4 +27,5 @@
 
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Escribime-25D366?style=social&logo=whatsapp)](https://wa.me/54XXXXXXXXXX)
 
-[![Instagram](https://img.shields.io/badge/Instagram-Seguime-E4405F?style=social&logo=instagram&logoColor=white)](https://www.instagram.com/devkore)
+
+[![Instagram](https://img.shields.io/badge/Instagram-Seguime-E4405F?style=social&logo=instagram&logoColor=white)](https://www.instagram.com/devkorecba)
