@@ -1,5 +1,5 @@
 ## Emanuel Ludueña | DevKore 🚀
-## Hago software para que los comercios trabajen mejor
+## Desarrollo software para que los comercios trabajen mejor
 
 💻 **Desarrollador web autodidacta** en Córdoba, Argentina
 🧾 Creador de **Mi Gestor**, un sistema de gestión y punto de venta para comercios
