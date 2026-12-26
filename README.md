@@ -1,16 +1,28 @@
-## Hi there 👋
+## Emanuel Ludueña | DevKore 🚀
+## Hago software para que los comercios trabajen mejor
 
-<!--
-**emanuelluduena/emanuelluduena** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Desarrollador web autodidacta** en Córdoba, Argentina
+🧾 Creador de **Mi Gestor**, un sistema de gestión y punto de venta para comercios
+🚀 Fundador de **DevKore**, mi marca de soluciones tecnológicas
 
-Here are some ideas to get you started:
+### Tecnologías
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML y CSS
+- JavaScript
+- MySQL
+- Backend (en crecimiento)
+
+### Mis proyectos
+
+- [Mi Gestor](https://migestor.com.ar): software SaaS de punto de venta y gestión de negocios, por suscripción
+- [DevKore](https://devkore.com.ar): servicios de desarrollo web
+
+### Vías de contacto
+
+[![Website](https://img.shields.io/badge/devkore.com.ar-up-green?style=social)](https://devkore.com.ar)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Emanuel-blue?style=social&logo=linkedin)](https://www.linkedin.com/in/emanuel-luduena)
+
+[![Email](https://img.shields.io/badge/Email-contacto-red?style=social&logo=gmail)](mailto:solucionesdevkore@gmail.com)
+
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Escribime-25D366?style=social&logo=whatsapp)](https://wa.me/54XXXXXXXXXX)
